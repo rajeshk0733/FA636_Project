@@ -1,0 +1,9 @@
+wrds
+pandas
+numpy
+scipy
+statsmodels
+pyarrow
+matplotlib
+ipykernel
+scikit-learn
