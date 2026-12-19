@@ -1,0 +1,13 @@
+,sample,n,failures,AUC DD,AUC Z,diff,z,p_value
+0,Main: DD vs Z,421858,12087,0.8208,0.7878,0.033,12.4589,0.0
+1,Z'' (non-manufacturing) instead of Z,421858,12087,0.8208,0.7866,0.0342,12.245,0.0
+2,Z with CRSP market value,421858,12087,0.8208,0.805,0.0159,6.1887,0.0
+3,DD with total liabilities as F,421858,12087,0.8716,0.7878,0.0837,40.6719,0.0
+4,Price >= $1 and assets >= $10m,380322,5319,0.8231,0.7556,0.0675,18.3165,0.0
+5,"One row per firm per year (December), 1y",104670,3005,0.8276,0.7902,0.0374,7.016,0.0
+6,"One row per firm per year (December), 3y",98855,7348,0.7683,0.7259,0.0424,11.965,0.0
+7,Strict: bankrupt or liquidated,421858,3022,0.8637,0.8098,0.0539,11.6053,0.0
+8,"Strict, December only",104670,757,0.866,0.8089,0.0571,6.0242,0.0
+9,"Strict, price >= $1 and assets >= $10m",380322,1653,0.8642,0.7906,0.0736,12.7969,0.0
+10,Codes 570/573 (company request) not counted as failure,421858,11305,0.8272,0.7947,0.0325,11.9158,0.0
+11,3 year horizon,398557,29863,0.7656,0.7246,0.041,23.3642,0.0

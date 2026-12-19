@@ -1,0 +1,4 @@
+model,test AUC,p vs DD only,p vs Z only,test N,test failures
+DD only,0.8355,,,145763,2543
+Z only,0.8088,,,145763,2543
+DD + Z,0.8387,0.1932,0.0,145763,2543
